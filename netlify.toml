@@ -1,0 +1,3 @@
+[build]
+  command = "install -D shopfloor_andon_alarm_paging_dashboard/index.html dist/index.html"
+  publish = "dist"
